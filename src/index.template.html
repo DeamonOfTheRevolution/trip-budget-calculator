@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Калькулятор бюджета поездки</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="panel">
+    <p class="eyebrow">ПЛАНИРОВАНИЕ ПОЕЗДКИ</p>
+    <h1>Калькулятор бюджета</h1>
+    <p class="intro">Оцените расходы до начала путешествия.</p>
+ 
+    <form id="budget-form">
+      <label for="days">Количество дней</label>
+      <input id="days" type="number" min="1" max="365" value="5" required>
+ 
+      <label for="daily">Расходы в день, ₽</label>
+      <input id="daily" type="number" min="0" step="100" value="3500" required>
+ 
+      <label for="transport">Транспорт, ₽</label>
+      <input id="transport" type="number" min="0" step="100" value="6000" required>
+ 
+      <button type="submit">Рассчитать бюджет</button>
+    </form>
+ 
+    <section class="result" aria-live="polite">
+      <span>Предварительный бюджет</span>
+      <strong id="total">23 500 ₽</strong>
+      <p id="details">Проживание и расходы: 17 500 ₽ · Транспорт: 6 000 ₽</p>
+    </section>
+    <footer>Версия {{VERSION}} · Сборка {{BUILD_NUMBER}} · {{BUILD_DATE}}</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

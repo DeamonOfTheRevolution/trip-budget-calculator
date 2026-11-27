@@ -1,0 +1,5 @@
+dist/
+reports/
+deploy/
+*.tar.gz
+.DS_Store
